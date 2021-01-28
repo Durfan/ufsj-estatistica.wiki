@@ -1,0 +1,1 @@
+UFSJ - Estatística / Prof.: Dr. Davi Butturi-Gomes - 2021/1
