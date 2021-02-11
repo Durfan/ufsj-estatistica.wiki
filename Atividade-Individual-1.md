@@ -1,5 +1,3 @@
-# ATIVIDADE INDIVIDUAL 1
-
 1. (2 pontos). Implemente a seguinte descrição narrativa:
     * Usuário informa o tamanho da população;
     * Usuário informa o tamanho da amostra;
