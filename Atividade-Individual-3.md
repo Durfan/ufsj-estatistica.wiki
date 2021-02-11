@@ -1,0 +1,5 @@
+1. Desenvolva um programa de simulação para verificar que o intervalo para a média normal com variância desconhecida baseado na distribuição t possui, de fato, 100(1−α)% de confiança. Esta verificação pode ser feita simulando muitas vezes diferentes amostras da distribuição normal, construindo o IC associado e verificando se o intervalo realmente contém o valor verdadeiro da média: se contiver, soma 1, se não contiver soma 0 e, a partir da soma final, calcula-se a porcentagem de inclusão.  
+__Dica 1:__ No R, a função `rnorm(n,mean,sd)` gera `n` valores aleatórios de uma população normal de média `mean` e desvio-padrão `sd`.  
+__Dica 2:__ No R, a função `dt(1-alpha/2,df=(n-1))` fornece o quantil da distribuição `t` para a construção de um IC de significância "alpha" (t tabelado) para uma amostra de tamanho `n` (e, portanto, `(n-1)` graus de liberdade).
+
+1. Construa um mapa mental da disciplina "Estatística e Probabilidade".
